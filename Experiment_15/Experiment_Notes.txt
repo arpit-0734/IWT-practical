@@ -1,0 +1,20 @@
+INTRODUCTION TO WEB TECHNOLOGIES – EXPERIMENT 15
+
+TITLE
+Responsive News Portal with Media Queries
+
+AIM
+Aim: A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+FILES
+- index.html: Source code for this experiment.
+
+
+HOW TO RUN
+1. Open this folder.
+2. Double-click index.html, or open it in a web browser.
+3. For best results, keep any companion files in the same folder.
+4. Some examples use online image, audio, or video URLs and may require an internet connection.
+
+SOURCE
+Prepared from the uploaded Introduction to Web Technologies practical file.
