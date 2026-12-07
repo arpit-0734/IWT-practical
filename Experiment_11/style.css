@@ -1,0 +1,31 @@
+body {
+background-color: #f0f4f8;
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 20px;
+}
+h1 {
+color: darkblue;
+text-align: center;
+font-size: 32px;
+}
+.content {
+background-color: white;
+padding: 25px;
+margin: 20px auto;
+width: 80%;
+border-radius: 10px;
+}
+#heading {
+color: purple;
+text-align: center;
+}
+p {
+color: #444;
+line-height: 1.6;
+font-size: 18px;
+}
+.highlight {
+color: red;
+font-weight: bold;
+}
