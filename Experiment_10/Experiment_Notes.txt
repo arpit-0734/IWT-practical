@@ -1,0 +1,20 @@
+INTRODUCTION TO WEB TECHNOLOGIES – EXPERIMENT 10
+
+TITLE
+Accessible College/Student Webpage
+
+AIM
+Aim: Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible from controls, keyboard-friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+FILES
+- index.html: Source code for this experiment.
+
+
+HOW TO RUN
+1. Open this folder.
+2. Double-click index.html, or open it in a web browser.
+3. For best results, keep any companion files in the same folder.
+4. Some examples use online image, audio, or video URLs and may require an internet connection.
+
+SOURCE
+Prepared from the uploaded Introduction to Web Technologies practical file.
