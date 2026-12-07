@@ -1,0 +1,20 @@
+INTRODUCTION TO WEB TECHNOLOGIES – EXPERIMENT 12
+
+TITLE
+Student Profile with CSS Selectors
+
+AIM
+Aim: Create a student profile webpage demonstrating element, class, ID, attribute, and combined selectors along with specificity, and inheritance.
+
+FILES
+- index.html: Source code for this experiment.
+
+
+HOW TO RUN
+1. Open this folder.
+2. Double-click index.html, or open it in a web browser.
+3. For best results, keep any companion files in the same folder.
+4. Some examples use online image, audio, or video URLs and may require an internet connection.
+
+SOURCE
+Prepared from the uploaded Introduction to Web Technologies practical file.
