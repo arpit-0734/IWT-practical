@@ -1,0 +1,20 @@
+INTRODUCTION TO WEB TECHNOLOGIES – EXPERIMENT 6
+
+TITLE
+Student Registration Form
+
+AIM
+Aim: A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+FILES
+- index.html: Source code for this experiment.
+
+
+HOW TO RUN
+1. Open this folder.
+2. Double-click index.html, or open it in a web browser.
+3. For best results, keep any companion files in the same folder.
+4. Some examples use online image, audio, or video URLs and may require an internet connection.
+
+SOURCE
+Prepared from the uploaded Introduction to Web Technologies practical file.
