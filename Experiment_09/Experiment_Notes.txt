@@ -1,0 +1,20 @@
+INTRODUCTION TO WEB TECHNOLOGIES – EXPERIMENT 9
+
+TITLE
+College/Student Portal UI
+
+AIM
+Aim: Create a college/student portal webpage with a well-organized navigation menu, clearly structured content sections, buttons, forms, and feedback messages. Apply basic UI/UX  principle to ensure that the interface is initiative , consistent, and easy to navigate.
+
+FILES
+- index.html: Source code for this experiment.
+
+
+HOW TO RUN
+1. Open this folder.
+2. Double-click index.html, or open it in a web browser.
+3. For best results, keep any companion files in the same folder.
+4. Some examples use online image, audio, or video URLs and may require an internet connection.
+
+SOURCE
+Prepared from the uploaded Introduction to Web Technologies practical file.
